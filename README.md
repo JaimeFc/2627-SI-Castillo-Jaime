@@ -143,24 +143,9 @@ Preparar una exposición o video de 10 a 15 minutos y un informe con el formato 
 - Video o exposición de 10 a 15 minutos.
 - Anexos con diagramas, matrices, capturas y enlaces.
 
-## Estructura prevista
+## Estructura de entregas
 
-La ubicación final de los documentos y evidencias aún no ha sido creada. Como preparación futura, se considera organizar el contenido en una carpeta principal del proyecto con subcarpetas para guía, informe, diagramas, matrices, evidencias, configuraciones y video.
-
-Ejemplo:
-
-```text
-docs/
-  guia/
-  informe/
-  diagramas/
-  matrices/
-  evidencias/
-  simulaciones/
-  video/
-```
-
-La creación de estas carpetas y la organización de los archivos se realizará posteriormente, cuando se comience la ejecución.
+Las cuatro entregas son parciales e incrementales y se alinean con los bloques de la guía. Cada etapa contiene `documento/`, `presentacion/`, `guion-video/` y `evidencias/`. Los archivos `.gitkeep` conservan estas carpetas en Git hasta que se agreguen sus materiales.
 
 ## Criterios de trabajo
 
@@ -176,9 +161,9 @@ La creación de estas carpetas y la organización de los archivos se realizará 
 
 El proyecto se organizará mediante cuatro entregas parciales e incrementales. Los resultados de una etapa servirán como base para las siguientes:
 
-1. [Entrega 1: fundamentos y riesgos](entrega-01-fundamentos-y-riesgos/README.md)
-2. [Entrega 2: gestión del riesgo y seguridad web](entrega-02-seguridad-web/README.md)
-3. [Entrega 3: seguridad de bases de datos y redes](entrega-03-bases-datos-redes/README.md)
-4. [Entrega 4: redes y propuesta final](entrega-04-redes-y-propuesta-final/README.md)
+1. [Entrega 1: fundamentos y riesgos](entregas/entrega-01-fundamentos-y-riesgos/README.md)
+2. [Entrega 2: seguridad web](entregas/entrega-02-seguridad-web/README.md)
+3. [Entrega 3: seguridad en bases de datos](entregas/entrega-03-seguridad-bases-de-datos/README.md)
+4. [Entrega 4: redes LAN/Wi-Fi y propuesta final](entregas/entrega-04-redes-lan-wifi-propuesta-final/README.md)
 
-Cada entrega contiene carpetas para el documento, las evidencias, el guion del video y la presentación.
+No se ha generado todavía contenido técnico de las entregas.
